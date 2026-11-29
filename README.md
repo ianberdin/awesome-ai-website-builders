@@ -107,6 +107,7 @@ AI-assisted builders focused on landing pages and conversion-oriented pages.
 - [Typedream](https://typedream.com) — No-code AI website builder for creators and small businesses to build sites and sell digital products.
 - [Unbounce Smart Builder](https://unbounce.com) — AI-assisted landing page builder that suggests industry-specific layouts and copy and routes traffic to higher-converting variants.
 - [Unicorn Platform](https://unicornplatform.com) — Drag-and-drop AI website and landing-page builder for startups, SaaS, and apps, with AI-generated copy and templates.
+- [make-landing](https://make-landing.com/) — AI landing page generator that writes the page (headline, benefits, FAQ, contact form, call to action) from a description of the business, with in-preview editing, a conversion audit and publishing on a make-landing.com subdomain with HTTPS.
 
 ## Platform and CMS AI Builder Features
 
