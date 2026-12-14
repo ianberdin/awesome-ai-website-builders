@@ -30,6 +30,7 @@ Tools that take a text prompt or a few questions and generate a complete, hostab
 - [Durable](https://durable.com) — AI website builder for small and service businesses that generates a complete site in about 30 seconds and bundles CRM, invoicing, and marketing tools.
 - [GoDaddy Airo](https://www.godaddy.com/airo) — AI platform that creates websites and stores through conversation and bundles domain, logo, and marketing-content generation.
 - [Hostinger AI Website Builder](https://www.hostinger.com/ai-website-builder) — AI builder that generates a website from a single prompt with integrated hosting.
+- [InstantSite](https://tryinstantsite.com) — AI-assisted website builder that creates an editable small-business website draft with search guidance and privacy-aware measurement.
 - [Jimdo Dolphin](https://www.jimdo.com) — AI builder that generates a multi-page website in about three minutes by asking questions about the user's business.
 - [Kleap](https://kleap.co) — AI website builder that generates deployable React sites from plain-language prompts, with domain, hosting, forms, analytics, SEO, and payments included.
 - [Landingsite.ai](https://www.landingsite.ai) — AI website builder that generates a site with copy, images, layout, and a logo from a short business description, with hosting and a custom domain.
