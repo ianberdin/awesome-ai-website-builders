@@ -64,6 +64,7 @@ Tools that generate editable code and often deploy full-stack web apps and sites
 - [MarsX](https://marsx.dev) — Open-source dev tool combining AI, no-code, and code via reusable microapps to build SaaS web and mobile applications.
 - [Replit Agent](https://replit.com/products/agent) — AI agent inside Replit that generates and deploys full-stack web and mobile apps from natural-language prompts.
 - [Rocket.new](https://www.rocket.new) — AI builder that turns prompts into websites and full-stack apps, generating frontend, backend, and database code.
+- [Silt](https://silt.app) — A coding-agent editor on a canvas that runs your React, Next.js or Vite app, where local coding agents edit it visually and open pull requests with before and after images.
 - [Softgen](https://softgen.ai) — AI web-app builder that turns natural-language specs into full-stack Next.js and Firebase projects with version history, GitHub export, and Vercel deploy.
 - [Taskade Genesis](https://www.taskade.com/wiki/genesis) — AI app builder that generates complete websites and business apps with databases, AI agents, and automations from a single prompt.
 - [Tempo](https://www.tempo.new) — Visual IDE that uses AI to design, plan, and generate React web apps with live preview and code export.
